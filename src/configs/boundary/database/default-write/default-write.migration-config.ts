@@ -1,0 +1,1 @@
+import "reflect-metadata";import path from "node:path";import { addAlias } from "module-alias";addAlias("#", path.join(__dirname, "..", "..", "..", "..", "..", "src"));import { DefaultWriteDatabaseConfig } from "./default-write.database-config";export const defaultWriteDatabaseConfig = new DefaultWriteDatabaseConfig()	.configs;

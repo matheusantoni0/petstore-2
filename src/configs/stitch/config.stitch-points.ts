@@ -1,0 +1,1 @@
+import { StitchPoint } from "@atlantjs/backend";export const configStitchPoint = {	database: {		defaultWrite: Symbol.for("DEFAULT_WRITE_DATABASE_STICH_POINT"),		defaultRead: Symbol.for("DEFAULT_READ_DATABASE_STICH_POINT"),	},} satisfies StitchPoint;

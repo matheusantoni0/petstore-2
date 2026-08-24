@@ -1,0 +1,1 @@
+import { stitchable } from "@atlantjs/backend";import { DatabaseSketch } from "@atlantjs/database";@stitchable()class DefaultReadDatabaseExtended extends DatabaseSketch {}export const DefaultReadDatabase = new DefaultReadDatabaseExtended();export type DefaultReadDatabase = typeof DefaultReadDatabase;

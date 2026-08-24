@@ -1,0 +1,9 @@
+{
+	"filters": {
+		"comments": true
+	},
+	"rules": {
+		"spellcheck-tech-word": true,
+		"no-todo": true
+	}
+}

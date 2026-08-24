@@ -1,0 +1,32 @@
+{
+	"template": {
+		"type": "backend",
+		"version": "1.0.0"
+	},
+	"dirs": {
+		"shared": "src/@shared/petstore-2-shared",
+		"modules": "src/modules",
+		"test": {
+			"unit": "tests/unit",
+			"e2e": "tests/e2e"
+		}
+	},
+	"branches": {
+		"protected": ["main", "develop"],
+		"alwaysSync": true
+	},
+	"feedback": "summary",
+	"protectedArtifactsDependencies": "error",
+	"language": {
+		"origin": "pt-BR",
+		"target": "en-US"
+	},
+	"translator": {
+		"provider": "deepl",
+		"apiKey": "284da327-2b89-49de-9660-20a00cbb9c3c:fx"
+	},
+	"ia": {
+		"agentModel": "",
+		"apiToken": ""
+	}
+}

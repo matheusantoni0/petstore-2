@@ -1,0 +1,63 @@
+
+services:
+  app.docker:
+    container_name: petstore-2-app-production
+    build:
+      context: .
+      dockerfile: ./.deploy/docker/production/Dockerfile
+      args:
+        APP_PORT: ${APP_PORT}
+        NODE_VERSION: ${NODE_VERSION}
+    restart: always
+    env_file: .env
+    environment:
+      ENVIRONMENT: production
+    networks:
+      - petstore-2-network
+    expose:
+      - ${APP_PORT}
+    depends_on:
+      mysql.docker:
+        condition: service_healthy
+
+  nginx.docker:
+    container_name: petstore-2-nginx-production
+    image: nginx:1.27-alpine
+    restart: always
+    depends_on:
+      app.docker:
+        condition: service_started
+    networks:
+      - petstore-2-network
+    ports:
+      - 80:80
+    volumes:
+      - ./.deploy/docker/production/nginx.conf:/etc/nginx/nginx.conf:ro
+      - ./.deploy/docker/production/default.conf:/etc/nginx/conf.d/default.conf:ro
+
+  mysql.docker:
+    container_name: petstore-2-mysql-production
+    image: mysql:8.0
+    restart: always
+    environment:
+      MYSQL_USER: ${DEFAULT_READ_DATABASE_USERNAME}
+      MYSQL_PASSWORD: ${DEFAULT_READ_DATABASE_PASSWORD}
+      MYSQL_ROOT_PASSWORD: ${DEFAULT_READ_DATABASE_PASSWORD}
+      MYSQL_DATABASE: ${DEFAULT_READ_DATABASE_NAME}
+      DATABASE_DEFAULT_SCHEMA: ${DEFAULT_READ_DATABASE_DEFAULT_SCHEMA}
+    networks:
+      - petstore-2-network
+    volumes:
+      - mysql_data:/var/lib/mysql
+    healthcheck:
+      test: ["CMD-SHELL", "mysqladmin ping -h localhost -u ${DEFAULT_READ_DATABASE_USERNAME} -p${DEFAULT_READ_DATABASE_PASSWORD} || exit 1"]
+      interval: 10s
+      timeout: 10s
+      retries: 3
+
+volumes:
+  mysql_data:
+
+networks:
+  petstore-2-network:
+    external: true

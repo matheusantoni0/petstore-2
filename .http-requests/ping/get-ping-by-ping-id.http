@@ -1,0 +1,2 @@
+GET {{baseUrl}}/ping/:pingId
+Content-Type: application/json

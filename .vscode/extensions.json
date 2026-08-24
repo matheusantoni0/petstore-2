@@ -1,0 +1,23 @@
+{
+	"recommendations": [
+		"Al3xCubed.annotation-lens-cubed",
+		"aliariff.auto-add-brackets",
+		"biomejs.biome",
+		"wmaurer.change-case",
+		"streetsidesoftware.code-spell-checker",
+		"ms-azuretools.vscode-containers",
+		"ms-azuretools.vscode-docker",
+		"mikestead.dotenv",
+		"EditorConfig.EditorConfig",
+		"usernamehw.errorlens",
+		"DavidAnson.vscode-markdownlint",
+		"mhutchie.git-graph",
+		"JeremyFunk.hidefiles",
+		"yzhang.markdown-all-in-one",
+		"Cardinal90.multi-cursor-case-preserve",
+		"natqe.reload",
+		"mutantdino.resourcemonitor",
+		"humao.rest-client",
+		"shardulm94.trailing-spaces"
+	]
+}

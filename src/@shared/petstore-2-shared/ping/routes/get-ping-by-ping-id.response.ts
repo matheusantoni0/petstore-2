@@ -1,0 +1,1 @@
+import { BodySketch, IsUv } from "@atlantjs/arch";import { PingUv } from "#/@shared/petstore-2-shared/ping/objects/ping/ping.uv";export class GetPingByPingIdResponse extends BodySketch {	@IsUv(() => PingUv)	public ping!: PingUv;}

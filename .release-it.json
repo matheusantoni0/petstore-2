@@ -1,0 +1,41 @@
+{
+	"git": {
+		"commitMessage": "🔖 chore(release): ${version} [skip ci]",
+		"tagName": "v${version}",
+		"requireBranch": ["main", "master"],
+		"addUntrackedFiles": false
+	},
+	"npm": {
+		"publish": false
+	},
+	"gitlab": {
+		"release": true,
+		"releaseName": "v${version}"
+	},
+	"plugins": {
+		"@release-it/conventional-changelog": {
+			"infile": "CHANGELOG.md",
+			"header": "# Changelog\n\n",
+			"preset": {
+				"name": "conventionalcommits",
+				"types": [
+					{ "type": "feat", "section": "🚀 New Features" },
+					{ "type": "fix", "section": "🐛 Bug Fixes" },
+					{ "type": "perf", "section": "⚡ Performance Improvements" },
+					{ "type": "refactor", "section": "🔥 Code Refactorings" },
+					{ "type": "docs", "section": "📝 Documentation" },
+					{ "type": "init", "section": "🎉 Initialization" },
+					{ "type": "build", "hidden": true },
+					{ "type": "style", "hidden": true },
+					{ "type": "test", "hidden": true },
+					{ "type": "revert", "hidden": true },
+					{ "type": "chore", "hidden": true }
+				]
+			},
+			"parserOpts": {
+				"headerPattern": "^(?:🎉|🏗️|🚀|⚡|🔥|🎨|🧪|📝|🐛|🔙)\\s(init|build|feat|perf|refactor|style|test|docs|fix|revert|chore)(?:\\(([^)]+)\\))?: (.+)$",
+				"headerCorrespondence": ["type", "scope", "subject"]
+			}
+		}
+	}
+}

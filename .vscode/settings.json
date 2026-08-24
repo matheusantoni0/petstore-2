@@ -1,0 +1,107 @@
+{
+	"js/ts.tsdk.path": "node_modules/typescript/lib",
+	"js/ts.tsdk.promptToUseWorkspaceVersion": true,
+	"editor.formatOnSave": true,
+	"editor.fontLigatures": true,
+	"editor.fontSize": 15,
+	"editor.guides.bracketPairs": "active",
+	"editor.quickSuggestionsDelay": 0,
+	"editor.smoothScrolling": true,
+	"editor.suggestFontSize": 14,
+	"editor.suggestLineHeight": 24,
+	"editor.insertSpaces": false,
+	"editor.tabSize": 2,
+	"redhat.telemetry.enabled": false,
+	"editor.wordWrap": "on",
+	"editor.wordWrapColumn": 120,
+	"editor.wrappingIndent": "indent",
+	"editor.suggest.preview": true,
+	"editor.suggest.showDeprecated": false,
+	"editor.suggest.showInlineDetails": false,
+	"editor.suggest.showStatusBar": false,
+	"editor.suggest.showWords": false,
+	"editor.semanticHighlighting.enabled": false,
+	"editor.inlineSuggest.suppressSuggestions": true,
+	"explorer.fileNesting.enabled": true,
+	"explorer.fileNesting.expand": false,
+	"explorer.fileNesting.patterns": {
+		"package.json": ".editorconfig, .github*, .gitlab*, .npm*, .tazerc*, .tool-versions, .vscode*, , dangerfile*, npm-shrinkwrap.json, .editorconfig, *atlantjs.json, atlantjs.json, atlantjs.json*, .releaserc.json, Dangerfile.js",
+		"biome.json": "lint-staged*, .yaml-lint.json, commitlint*, .textlint*, .lintstagedrc*, .commitlint*, .markdownlint*, .ls-lint.yml, knip.*, .knip.*",
+		".env": "*.env, .env.*, .envrc, env.d.ts,  .env.test",
+		".gitignore": ".gitattributes, .gitmodules, .gitmessage, .mailmap, .git-blame*",
+		"Dockerfile": "*.dockerfile, .devcontainer.*, .dockerignore, captain-definition, compose.*, docker-compose.*, dockerfile*",
+		"Makefile": "*.mk, *Dockerfile, Dockerfile, Dockerfile*, *docker-compose.yml, docker-compose.yml, docker-compose.yml*, .release-it*, ",
+		"README*": "AUTHORS, Authors, BACKERS*, Backers*, CHANGELOG*, CITATION*, CODEOWNERS, CODE_OF_CONDUCT*, CONTRIBUTING*, CONTRIBUTORS, COPYING*, CREDITS, Changelog*, Citation*, Code_Of_Conduct*, Codeowners, Contributing*, Contributors, Copying*, Credits, GOVERNANCE.MD, Governance.md, HISTORY.MD, History.md, LICENSE*, License*, MAINTAINERS, Maintainers, README-*, README_*, RELEASE_NOTES*, ROADMAP.MD, Readme-*, Readme_*, Release_Notes*, Roadmap.md, SECURITY.MD, SPONSORS*, Security.md, Sponsors*, authors, backers*, changelog*, citation*, code_of_conduct*, codeowners, contributing*, contributors, copying*, credits, governance.md, history.md, license*, maintainers, readme-*, readme_*, release_notes*, roadmap.md, security.md, sponsors*",
+		"tsconfig.json": "tsconfig.build.json, tsconfig.build.json*, tsconfig.build.json*, tsconfig.test.json"
+	},
+	"workbench.colorCustomizations": {
+		"titleBar.activeBackground": "#985AAE",
+		"titleBar.activeForeground": "#ffff",
+
+		"statusBar.background": "#985AAE",
+		"statusBar.foreground": "#ffff"
+	},
+	"editor.rulers": [80, 120],
+	"editor.quickSuggestions": {
+		"strings": true,
+		"other": true,
+		"comments": false
+	},
+	"search.exclude": {
+		"out": true,
+		"build": false,
+		".yalc": true,
+		"npm-shrinkwrap.json": true,
+		"node_modules": true
+	},
+	"editor.hideCursorInOverviewRuler": true,
+	"editor.lineHeight": 1.8,
+	"editor.lineNumbers": "on",
+	"editor.fontWeight": "bold",
+	"editor.minimap.enabled": false,
+	"editor.padding.top": 20,
+	"editor.parameterHints.enabled": false,
+	"editor.defaultFormatter": "biomejs.biome",
+	"editor.find.autoFindInSelection": "multiline",
+	"editor.fontFamily": "JetBrains Mono",
+	"editor.cursorSmoothCaretAnimation": "on",
+	"editor.cursorBlinking": "smooth",
+	"editor.foldingImportsByDefault": true,
+	"editor.codeActionsOnSave": {
+		"source.organizeImports.biome": "explicit",
+		"source.removeUnusedImports": "always",
+		"source.addMissingImports": "always"
+	},
+	"[javascript]": {
+		"editor.defaultFormatter": "biomejs.biome"
+	},
+	"[javascriptreact]": {
+		"editor.defaultFormatter": "biomejs.biome"
+	},
+	"[json]": {
+		"editor.defaultFormatter": "biomejs.biome"
+	},
+	"[jsonc]": {
+		"editor.defaultFormatter": "biomejs.biome"
+	},
+	"[typescript]": {
+		"editor.defaultFormatter": "biomejs.biome"
+	},
+	"[typescriptreact]": {
+		"editor.defaultFormatter": "biomejs.biome"
+	},
+	"rest-client.environmentVariables": {
+		"$shared": {
+			"test": "ABC"
+		},
+		"dev": {
+			"baseUrl": "https://api.example.com"
+		},
+		"local": {
+			"baseUrl": "http://localhost:80"
+		},
+		"prod": {
+			"host": "https://api.example.com"
+		}
+	}
+}

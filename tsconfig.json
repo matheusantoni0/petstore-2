@@ -1,0 +1,1 @@
+{	"extends": "./node_modules/@atlantjs/arch/tsconfig.backend.json",	"compilerOptions": {		"outDir": "build",		"rootDir": ".",		"paths": {			"#/*": ["./src/*"],			"@tests/*": ["./tests/*"]		}	},	"include": ["src/**/*", "tests/**/*"],	"exclude": [".dev", "node_modules", "build"]}

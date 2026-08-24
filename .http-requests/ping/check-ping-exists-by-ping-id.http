@@ -1,0 +1,2 @@
+HEAD {{baseUrl}}/ping/check-ping-exists-by-ping-id/:pingId
+Content-Type: application/json

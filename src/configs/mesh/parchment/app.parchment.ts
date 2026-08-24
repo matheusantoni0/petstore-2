@@ -1,0 +1,1 @@
+import { Parchment } from "@atlantjs/parchment";export const APP_PORT = Parchment.verse<number>({	name: "APP_PORT",	description: "The port on which the application will run",	type: "port-number",	isRequired: true,});

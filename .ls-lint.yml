@@ -1,0 +1,16 @@
+ls:
+  src/**:
+    .js: kebab-case
+    .ts: kebab-case
+    .jsx: kebab-case
+    .tsx: kebab-case
+    .css: kebab-case
+    .scss: kebab-case
+
+ignore:
+  - .git
+  - node_modules
+  - dist
+  - build
+  - src/configs/boundary/database/**/migrations
+  - src/configs/boundary/database/**/seeds

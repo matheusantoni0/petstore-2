@@ -1,0 +1,1 @@
+{	"extends": "./tsconfig.json",	"include": ["src/**/*", "package.json", "package-lock.json", "README.md"],	"exclude": ["node_modules", "build", "*.spec.ts"]}

@@ -1,0 +1,28 @@
+{
+	"$schema": "https://unpkg.com/knip@6/schema.json",
+	"project": ["src/**/*.{js,ts}"],
+	"ignore": [
+		"src/**/index.{js,ts}",
+		"src/**/*-migrations.config.{js,ts}",
+		"src/**/migrations/**/*.{js,ts}",
+		"**/@shared/**/*.{js,ts}",
+		"src/**/*.stitches.{js,ts}"
+	],
+	"ignoreBinaries": ["make"],
+	"ignoreDependencies": [
+		"better-sqlite3",
+		"mysql2",
+		"@commitlint/cli",
+		"@types/module-alias",
+		"execa",
+		"markdownlint",
+		"textlint-filter-rule-comments",
+		"textlint-rule-no-todo",
+		"textlint-rule-spellcheck-tech-word",
+		"yaml-lint",
+		"danger",
+		"lint-staged",
+		"listr2",
+		"tsconfig-paths"
+	]
+}

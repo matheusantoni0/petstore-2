@@ -1,0 +1,2 @@
+DELETE {{baseUrl}}/ping/delete-by-ping-id/:pingId
+Content-Type: application/json

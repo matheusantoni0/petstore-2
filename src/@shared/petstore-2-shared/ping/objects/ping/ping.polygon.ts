@@ -1,0 +1,1 @@
+import { MetadataPolygon } from "@atlantjs/arch";export interface PingPolygon {	id: string;	metadata: MetadataPolygon;}
