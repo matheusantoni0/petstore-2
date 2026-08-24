@@ -1,0 +1,1 @@
+import { Stitches, StitchesSketch } from "@atlantjs/backend";class PetStitches extends StitchesSketch {	private static stitches: Stitches = {};	public constructor() {		super(PetStitches.stitches);	}}export const petStitches = new PetStitches();

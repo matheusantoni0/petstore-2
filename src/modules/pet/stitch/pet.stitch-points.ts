@@ -1,0 +1,1 @@
+import { StitchPoint } from "@atlantjs/backend";export const petStitchPoint = {} satisfies StitchPoint;
