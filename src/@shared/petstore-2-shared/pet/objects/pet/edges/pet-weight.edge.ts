@@ -1,0 +1,1 @@
+import { NumberEdgeSketch } from "@atlantjs/arch";export class PetWeightEdge extends NumberEdgeSketch<"PetWeightEdge"> {}

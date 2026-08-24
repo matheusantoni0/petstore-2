@@ -1,0 +1,1 @@
+import { StringEdgeSketch } from "@atlantjs/arch";export class PetColorEdge extends StringEdgeSketch<"PetColorEdge"> {}

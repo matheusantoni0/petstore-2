@@ -1,0 +1,1 @@
+import { MetadataPolygon } from "@atlantjs/arch";export interface PetPolygon {	id: string;	name: string;	color: string;	weight: number;	metadata: MetadataPolygon;}

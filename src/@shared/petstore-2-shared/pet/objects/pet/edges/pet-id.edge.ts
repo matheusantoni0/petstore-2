@@ -1,0 +1,1 @@
+import { UlidSketchEdge } from "@atlantjs/arch";export class PetIdEdge extends UlidSketchEdge<"PetIdEdge"> {}
